@@ -29,6 +29,12 @@ class CardBuilder {
     return this
   }
 
+  setFixedFooter (fixedFooter) {
+    this._card.setFixedFooter(fixedFooter)
+
+    return this
+  }
+
   build () {
     return this._card
   }

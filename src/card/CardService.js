@@ -7,6 +7,7 @@ const CardAction = require('./classes/CardAction')
 const CardBuilder = require('./classes/CardBuilder')
 const CardHeader = require('./classes/CardHeader')
 const CardSection = require('./classes/CardSection')
+const FixedFooter = require('./classes/FixedFooter')
 const Image = require('./classes/Image')
 const ImageButton = require('./classes/ImageButton')
 const KeyValue = require('./classes/KeyValue')
@@ -110,6 +111,10 @@ class CardService {
 
   static newUniversalActionResponseBuilder () {
     return new UniversalActionResponseBuilder()
+  }
+
+  static newFixedFooter () {
+    return new FixedFooter();
   }
 
   static get ComposeEmailType () {
