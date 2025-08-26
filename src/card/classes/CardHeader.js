@@ -24,6 +24,12 @@ class CardHeader extends BaseClass {
 
     return this
   }
+
+  setImageAltText (altText) {
+    this._data.imageAltText = altText
+
+    return this
+  }
 }
 
 module.exports = CardHeader
