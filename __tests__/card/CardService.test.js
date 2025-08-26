@@ -15,6 +15,7 @@ const TextInput = require('../../src/card/classes/TextInput')
 const SelectionInput = require('../../src/card/classes/SelectionInput')
 const Image = require('../../src/card/classes/Image')
 const UniversalActionResponseBuilder = require('../../src/card/classes/UniversalActionResponseBuilder')
+const FixedFooter = require('../../src/card/classes/FixedFooter')
 
 describe('CardService', () => {
   it('it should return the new instance of classes.CardHeader', () => {
@@ -80,5 +81,10 @@ describe('CardService', () => {
   it('it should return the new instance of classes.UniversalActionResponseBuilder', () => {
     expect(CardService.newUniversalActionResponseBuilder())
       .toBeInstanceOf(UniversalActionResponseBuilder)
+  })
+
+  it('it should return the new instance of classes.FixedFooter', () => {
+    expect(CardService.newFixedFooter())
+      .toBeInstanceOf(FixedFooter)
   })
 })

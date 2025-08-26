@@ -20,4 +20,9 @@ describe('CardHeader', () => {
     expect((new CardHeader()).setSubtitle('test-subtitle').getData())
       .toEqual({ subTitle: 'test-subtitle' })
   })
+
+  it('Should set image alt text', () => {
+    expect((new CardHeader()).setImageAltText('test-alt-text').getData())
+      .toEqual({ imageAltText: 'test-alt-text' })
+  })
 })

@@ -2,6 +2,7 @@ const Card = require('../../../src/card/classes/Card')
 const CardHeader = require('../../../src/card/classes/CardHeader')
 const CardSection = require('../../../src/card/classes/CardSection')
 const CardAction = require('../../../src/card/classes/CardAction')
+const FixedFooter = require('../../../src/card/classes/FixedFooter')
 
 describe('Card', () => {
   it('Should set the name', () => {
@@ -57,5 +58,23 @@ describe('Card', () => {
       cardActions: [{}, {}],
       sections: [],
     })
+  })
+
+  it('Should set the fixed footer', () => {
+    const card = new Card().setFixedFooter(new FixedFooter())
+
+    expect(card.printJson()).toEqual({
+      cardActions: [],
+      sections: [],
+      fixedFooter: {
+        primaryButton: null,
+        secondaryButton: null
+      },
+    })
+  })
+
+  it('Should throw an exception on set the fixed footer', () => {
+    expect(new Card().setFixedFooter)
+      .toThrowError('Invalid value passed for "setFixedFooter"')
   })
 })
