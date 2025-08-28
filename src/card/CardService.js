@@ -114,7 +114,7 @@ class CardService {
   }
 
   static newFixedFooter () {
-    return new FixedFooter();
+    return new FixedFooter()
   }
 
   static get ComposeEmailType () {

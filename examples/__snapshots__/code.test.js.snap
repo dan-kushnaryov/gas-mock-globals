@@ -3,6 +3,19 @@
 exports[`Gmail cards snapshot 1`] = `
 Object {
   "cardActions": Array [],
+  "fixedFooter": Object {
+    "primaryButton": TextButton {
+      "_data": Object {
+        "onClick": Object {
+          "action": Object {
+            "actionMethodName": "handlePrimaryButtonClick",
+          },
+        },
+        "text": "Primary Button",
+      },
+    },
+    "secondaryButton": null,
+  },
   "header": Object {
     "title": "Card title",
   },

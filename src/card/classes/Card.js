@@ -50,12 +50,12 @@ class Card extends BaseClass {
 
   setFixedFooter(fixedFooter) {
     if ((fixedFooter instanceof FixedFooter) === false) {
-      throw new Error('Invalid value passed for "setFixedFooter"');
+      throw new Error('Invalid value passed for "setFixedFooter"')
     }
 
-    this._data.fixedFooter = fixedFooter.getData();
+    this._data.fixedFooter = fixedFooter.getData()
 
-    return this;
+    return this
   }
 
   printJson() {

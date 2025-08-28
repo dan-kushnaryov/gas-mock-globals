@@ -12,6 +12,7 @@
     "no-underscore-dangle": "off",
     "comma-dangle": "off",
     "class-methods-use-this": "off",
-    "linebreak-style": "off"
+    "linebreak-style": "off",
+    "space-before-function-paren": "off"
   }
 }
