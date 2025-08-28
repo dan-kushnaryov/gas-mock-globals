@@ -33,6 +33,13 @@ class Navigation extends BaseClass {
       .push({ popCard: null })
     return this
   }
+
+  popToRoot () {
+    this._data
+      .cardNavigations
+      .push({ popToRoot: null })
+    return this
+  }
 }
 
 module.exports = Navigation
