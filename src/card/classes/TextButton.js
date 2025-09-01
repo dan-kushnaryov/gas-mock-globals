@@ -3,7 +3,7 @@ const Button = require('./Button')
 const AuthorizationAction = require('./AuthorizationAction')
 
 class TextButton extends Button {
-  setAuthorizationAction (action) {
+  setAuthorizationAction(action) {
     if ((action instanceof AuthorizationAction) === false) {
       throw new Error('Invalid value passed for "setAuthorizationAction"')
     }
@@ -13,17 +13,22 @@ class TextButton extends Button {
     return this
   }
 
-  setText (text) {
+  setText(text) {
     this._data.text = text
     return this
   }
 
-  setTextButtonStyle (style) {
+  setTextButtonStyle(style) {
     this._data.style = style
     return this
   }
 
-  getData () {
+  setDisabled(disabled) {
+    this._data.disabled = disabled
+    return this
+  }
+
+  getData() {
     return { textButton: super.getData() }
   }
 }

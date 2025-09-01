@@ -20,6 +20,8 @@ const TextButton = require('./classes/TextButton')
 const TextInput = require('./classes/TextInput')
 const TextParagraph = require('./classes/TextParagraph')
 const UniversalActionResponseBuilder = require('./classes/UniversalActionResponseBuilder')
+const Switch = require('./classes/Switch')
+const DecoratedText = require('./classes/DecoratedText')
 
 // enums
 const ComposeEmailType = require('./enums/ComposedEmailType')
@@ -115,6 +117,14 @@ class CardService {
 
   static newFixedFooter () {
     return new FixedFooter()
+  }
+
+  static newDecoratedText () {
+    return new DecoratedText()
+  }
+
+  static newSwitch () {
+    return new Switch()
   }
 
   static get ComposeEmailType () {
