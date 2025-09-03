@@ -1,4 +1,6 @@
 const SpreadsheetStubConfiguration = require('../../src/spreadsheet/classes/SpreadsheetStubConfiguration')
+const RangeStubConfiguration = require('../../src/spreadsheet/classes/RangeStubConfiguration')
+
 const Spreadsheet = require('../../src/spreadsheet/Spreadsheet')
 
 describe('Spreadsheet', () => {
@@ -27,6 +29,27 @@ describe('Spreadsheet', () => {
 
     expect(SpreadsheetStubConfiguration.getLocale()).toBe(locale)
     expect(SpreadsheetStubConfiguration.getTimeZone()).toBe(tz)
+  })
+
+  it('Should insert & getSheetByName', () => {
+    const sheetName = 'Dummy Sheet'
+    const sheet = SpreadsheetStubConfiguration.insertSheet(sheetName)
+    expect(sheet.getName()).toBe(sheetName)
+    expect(Spreadsheet.getSheetByName(sheetName)).toBe(sheet)
+  })
+
+  it('Should set & get ActiveSheet', () => {
+    const sheet = SpreadsheetStubConfiguration.insertSheet('Dummy Sheet')
+    SpreadsheetStubConfiguration.setActiveSheet(sheet)
+    expect(Spreadsheet.getActiveSheet()).toBe(sheet)
+  })
+
+  it('Should set & get CurrentCell', () => {
+    const cell = SpreadsheetStubConfiguration.setCurrentCell(
+      RangeStubConfiguration
+    )
+    expect(Spreadsheet.getCurrentCell()).toBe(cell)
+    expect(cell).toBeDefined()
   })
 
   beforeEach(() => {
