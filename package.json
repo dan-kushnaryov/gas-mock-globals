@@ -1,6 +1,6 @@
 {
   "name": "@ilanlal/gas-mock-globals",
-  "version": "2.2.1",
+  "version": "2.2.2",
   "description": "A library that mocks Google Apps Script Services",
   "main": "src/index.js",
   "scripts": {
@@ -20,7 +20,7 @@
   "publishConfig": {
       "registry": "https://npm.pkg.github.com"
   },
-  "author": "Ilan Laloum",
+  "author": "Ilan Laloum <ilan_laloum@hotmail.com> (https://github.com/ilanlal)",
   "license": "MIT",
   "jest": {
     "modulePaths": [
