@@ -55,7 +55,8 @@ class SheetStubConfiguration {
     }
 
     getRange(a1Notation) {
-        return RangeStubConfiguration.setA1Notation(a1Notation)
+        this._range = RangeStubConfiguration.setA1Notation(a1Notation)
+        return this._range
     }
 
     getSelection() {
@@ -67,8 +68,8 @@ class SheetStubConfiguration {
     }
 
     setActiveRange(range = RangeStubConfiguration) {
-        this._range = range
-        return this._range
+        this._selection = range
+        return this._selection
     }
 
     setActiveSelection(selection = null) {

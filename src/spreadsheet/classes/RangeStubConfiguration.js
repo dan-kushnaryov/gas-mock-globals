@@ -50,6 +50,11 @@ class RangeStubConfiguration {
         return this._verticalAlignment
     }
 
+    setA1Notation(a1Notation) {
+        this._a1Notation = a1Notation
+        return this
+    }
+
     setHorizontalAlignment(value) {
         this._horizontalAlignment = value
     }
